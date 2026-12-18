@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qarsildoq</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="bosh-sahifa">
+      <nav class="navbar">
+        <a class="logo" href="#bosh-sahifa"
+          ><img src="./images/logo.svg" alt="Qarsildoq"
+        /></a>
+        <div class="nav-links">
+          <a href="#menyu">Menyu</a>
+          <a href="#kombo">Kombo</a
+          ><a href="#narxlar">Narxlar</a>
+          <a href="#buyurtma">Buyurtma</a>
+          <a href="tel:+998886636003">Aloqa</a>
+        </div>
+        <div class="nav-contact">
+          <a href="tel:+998886636003">+998 88 663 60 03</a>
+          <button class="cart-button" type="button">
+            Savat <span>0</span>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-content">
+          <p class="hero-label">Yangi: Dabl chizburger</p>
+          <h1>Issiq, qarsildoq va <span>mazali.</span></h1>
+          <p class="hero-description">
+            Burger, lavash va hot-dog — har kuni yangi mahsulotlardan
+            tayyorlanadi va issiqligicha yetkaziladi.
+          </p>
+          <div class="hero-buttons">
+            <button class="red-button" type="button">Menyuni ko‘rish</button
+            ><button class="outline-button" type="button">
+              Buyurtma berish
+            </button>
+          </div>
+          <div class="hero-divider"></div>
+          <div class="hero-categories">
+            <div><strong>Burger</strong><span>mol go‘shtidan</span></div>
+            <div><strong>Lavash</strong><span>tovuq va mol</span></div>
+            <div><strong>Hot-dog</strong><span>klassik va achchiq</span></div>
+          </div>
+        </div>
+        <div class="hero-product">
+          <img
+            class="hero-image"
+            src="./images/barr-img.svg"
+            alt="Dabl chizburger"
+          />
+          <div class="hero-price">
+            <p>
+              <strong>Dabl chizburger</strong> · 2 kotlet · cheddar · sous
+            </p>
+            <strong class="price">42 000 so‘m</strong>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="menyu">
+        <p class="label">YANGI TAYYORLANADI</p>
+        <h2>Menyu</h2>
+        <div class="categories">
+          <span>Burgerlar</span><span>Lavash</span><span>Hot-dog</span
+          ><span>Pitsa</span><span>Ichimliklar</span>
+        </div>
+        <h3>Eng ko‘p buyurtma qilinadi</h3>
+        <div class="products">
+          <article class="product">
+            <img
+              src="./images/Image%20(Klassik%20burger).svg"
+              alt="Klassik burger"
+            />
+            <h3>Klassik burger</h3>
+            <p>Mol go‘shti, pomidor, salat, sous</p>
+            <strong>32 000 so‘m</strong><button class="add-button" type="button" aria-label="Add">+</button>
+          </article>
+          <article class="product">
+            <img
+              src="./images/Image%20(Chizburger).svg"
+              alt="Chizburger"
+            />
+            <h3>Chizburger</h3>
+            <p>Cheddar pishlog‘i, tuzlangan bodring</p>
+            <strong>36 000 so‘m</strong><button class="add-button" type="button" aria-label="Add">+</button>
+          </article>
+          <article class="product">
+            <img
+              src="./images/Image%20(Tovuqli%20lavash).svg"
+              alt="Tovuqli lavash"
+            />
+            <h3>Tovuqli lavash</h3>
+            <p>Tovuq, kartoshka fri, sous</p>
+            <strong>30 000 so‘m</strong><button class="add-button" type="button" aria-label="Add">+</button>
+          </article>
+          <article class="product">
+            <img src="./images/Image%20(Achchiq%20hot-dog).svg" alt="Achchiq hot-dog" />
+            <h3>Achchiq hot-dog</h3>
+            <p>Sosiska, jalapeno, xantal</p>
+            <strong>18 000 so‘m</strong><button class="add-button" type="button" aria-label="Add">+</button>
+          </article>
+          <article class="product">
+            <img src="./images/Image%20(Kartoshka%20fri).svg" alt="Kartoshka fri" />
+            <h3>Kartoshka fri</h3>
+            <p>Qarsildoq, tuzli, ketchup bilan</p>
+            <strong>15 000 so‘m</strong><button class="add-button" type="button" aria-label="Add">+</button>
+          </article>
+          <article class="product">
+            <img src="./images/Image%20(Uy%20limonadi).svg" alt="Uy limonadi" />
+            <h3>Uy limonadi</h3>
+            <p>Limon, yalpiz, muz · 0,5 l</p>
+            <strong>12 000 so‘m</strong><button class="add-button" type="button" aria-label="Add">+</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section combo" id="kombo">
+        <p class="label">KOMBO TAKLIFLAR</p>
+        <h2>Ko‘proq oling — kamroq to‘lang</h2>
+        <div class="combos">
+          <article>
+            <h3>Yakka</h3>
+            <strong>45 000 so‘m</strong>
+            <ul><li>Klassik burger</li><li>Kartoshka fri</li><li>Limonad 0,5 l</li></ul>
+            <button type="button">Tanlash</button>
+          </article>
+          <article class="popular">
+            <p class="label">Eng kop tanlanadi</p>
+            <h3>Juftlik</h3>
+            <strong>85 000 so‘m</strong>
+            <ul><li>2 ta chizburger</li><li>2 ta kartoshka fri</li><li>2 ta limonad</li><li>Sous tanlovi</li></ul>
+            <button type="button">Tanlash</button>
+          </article>
+          <article>
+            <h3>Oilaviy</h3>
+            <strong>160 000 so‘m</strong>
+            <ul><li>4 ta burger</li><li>2 ta lavash</li><li>4 ta kartoshka fri</li><li>1,5 l limonad</li><li>Desert sovgasi</li></ul>
+            <button type="button">Tanlash</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section benefits">
+  <article>
+    <img class="benefit-icon" src="./images/Text.svg" alt="">
+    <b>Tez yetkazish</b>
+    <p>Shahar bo‘ylab 30–40 daqiqada, issiqligicha eshigingizgacha.</p>
+  </article>
+  <article>
+    <img class="benefit-icon" src="./images/Text%20(1).svg" alt="">
+    <b>Yangi mahsulotlar</b>
+    <p>Go‘sht, non va sabzavotlar har tong yangidan keltiriladi.</p>
+  </article>
+  <article>
+    <img class="benefit-icon" src="./images/Text%20(2).svg" alt="">
+    <b>Halol</b>
+    <p>Barcha go‘sht mahsulotlari halol sertifikatiga ega.</p>
+  </article>
+</section>
+
+      <section class="section prices" id="narxlar">
+        <p class="label">HAMYONBOP NARXLAR</p>
+        <h2>Narxlar jadvali</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Taom</th>
+              <th>Turi</th>
+              <th>Hajmi</th>
+              <th>Narxi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Klassik burger</td>
+              <td>Burger</td>
+              <td>250 g</td>
+              <td>32 000 so‘m</td>
+            </tr>
+            <tr>
+              <td>Chizburger</td>
+              <td>Burger</td>
+              <td>270 g</td>
+              <td>36 000 so‘m</td>
+            </tr>
+            <tr>
+              <td>Tovuqli lavash</td>
+              <td>Lavash</td>
+              <td>350 g</td>
+              <td>30 000 so‘m</td>
+            </tr>
+            <tr>
+              <td>Kartoshka fri</td>
+              <td>Gazak</td>
+              <td>150 g</td>
+              <td>15 000 so‘m</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section order" id="buyurtma">
+        <div>
+          <p class="label">BUYURTMA</p>
+          <h2>Buyurtma berish</h2>
+          <form>
+            <label
+              >Ismingiz<input type="text" placeholder="Masalan, Aziz" /></label
+            ><label
+              >Telefon<input
+                type="tel"
+                placeholder="+998 90 123 45 67" /></label
+            ><label
+              >Taom<select>
+                <option>Klassik burger</option>
+                <option>Chizburger</option>
+                <option>Tovuqli lavash</option>
+              </select></label
+            ><button class="red-button" type="button">
+              Buyurtmani yuborish
+            </button>
+          </form>
+        </div>
+        <div class="map">
+          <iframe
+            title="Toshkent xaritasi"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=69.1900%2C41.2600%2C69.3100%2C41.3300&layer=mapnik&marker=41.2995%2C69.2401"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    <footer>
+  <div class="footer-content">
+    <div class="footer-brand-block">
+      <a class="footer-brand" href="#bosh-sahifa"><span class="footer-mark">Q</span>Qarsildoq</a>
+      <p>Issiq, qarsildoq va mazali.</p>
+      <p>Burger, lavash va hot-dog — har kuni yangi.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Menyu</h3>
+      <a href="#menyu">Burgerlar</a>
+      <a href="#menyu">Lavash</a>
+      <a href="#menyu">Hot-dog</a>
+      <a href="#menyu">Ichimliklar</a>
+    </div>
+    <div class="footer-column">
+      <h3>Kompaniya</h3>
+      <a href="#kombo">Kombo takliflar</a>
+      <a href="#narxlar">Narxlar</a>
+      <a href="#buyurtma">Buyurtma berish</a>
+    </div>
+    <div class="footer-column" id="contact">
+      <h3>Aloqa</h3>
+      <a href="tel:+998886636003">+998 88 663 60 03</a>
+      <span>Toshkent shahri</span>
+      <span>Har kuni: 10:00–23:00</span>
+      <span>Telegram · Instagram</span>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Qarsildoq</span><span>Yaxshi ta’m, tez yetkazish</span></div>
+</footer>
+  </body>
+</html>
+
+
+
+
+
+
+

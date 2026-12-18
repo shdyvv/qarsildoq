@@ -1,0 +1,351 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #201713; background: #fff; font-family: Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+.navbar { max-width: 1200px; height: 80px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 0 24px; }
+.logo img { width: 145px; display: block; }
+.nav-links, .nav-contact { display: flex; align-items: center; gap: 25px; font-size: 14px; font-weight: bold; }
+.nav-links span { cursor: default; }
+.nav-contact { gap: 15px; }
+.cart-button { padding: 14px 22px; border: 0; border-radius: 30px; color: white; background: #201713; cursor: default; }
+.hero { max-width: 1200px; min-height: 480px; margin: 20px auto 70px; padding: 45px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; border-radius: 24px; color: white; background: #201713; }
+.hero-label { display: inline-block; padding: 8px 14px; border-radius: 20px; color: #201713; background: #ffc72c; font-size: 12px; }
+h1 { max-width: 500px; margin: 18px 0; font-size: 52px; line-height: 1.05; }
+h1 span { color: #ffc72c; }
+.hero-description { max-width: 440px; color: #d4cbc5; line-height: 1.7; }
+.hero-buttons { display: flex; gap: 12px; margin: 24px 0; }
+.red-button, .outline-button { padding: 14px 23px; border-radius: 25px; font-weight: bold; cursor: default; }
+.red-button { border: 0; color: white; background: #df241f; }
+.outline-button { border: 1px solid #81746b; color: white; background: transparent; }
+.hero-divider { height: 1px; margin: 25px 0 18px; background: #554a43; }
+.hero-categories { display: flex; gap: 35px; }
+.hero-categories div { display: grid; gap: 5px; }
+.hero-categories span { color: #b9aea6; font-size: 12px; }
+.hero-product { position: relative; padding-bottom: 55px; }
+.hero-image { width: 100%; height: 310px; object-fit: cover; border-radius: 18px; }
+.hero-price { position: absolute; right: 0; bottom: 0; left: 0; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border-radius: 0 0 18px 18px; color: #201713; background: #fff8ee; }
+.hero-price p { margin: 0; font-size: 12px; line-height: 1.6; }
+.price { color: #df241f; white-space: nowrap; }
+.section { max-width: 1200px; margin: auto; padding: 55px 24px; }
+.label { color: #b93832; font-size: 11px; font-weight: bold; letter-spacing: 1px; }
+h2 { margin: 8px 0 25px; font-size: 34px; }
+.categories { display: flex; gap: 10px; margin: 25px 0; }
+.categories span { padding: 10px 17px; border: 1px solid #eee4d8; border-radius: 25px; font-size: 13px; }
+.products, .combos, .benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.product { overflow: hidden; padding-bottom: 18px; border: 1px solid #eee4d8; border-radius: 16px; }
+.product img { width: 100%; height: 210px; object-fit: cover; }
+.product h3, .product p, .product strong { margin-right: 16px; margin-left: 16px; }
+.product p { min-height: 34px; color: #857b72; font-size: 13px; }
+.combo { max-width: none; padding: 65px max(24px, calc((100% - 1152px) / 2)); background: #fff8ee; }
+.combos article { padding: 25px; border: 1px solid #eee4d8; border-radius: 18px; background: white; }
+.combos h3 { margin-bottom: 8px; }
+.combos article > strong { font-size: 27px; }
+.combos article p:not(.label) { color: #857b72; }
+.combos button { width: 100%; padding: 13px; border: 0; border-radius: 24px; color: white; background: #201713; }
+.combos .popular { color: white; background: #df241f; }
+.popular .label { color: #ffc72c; }
+.benefits article { padding: 24px; border: 1px solid #eee4d8; border-radius: 16px; }
+.benefits p { color: #857b72; font-size: 13px; }
+.prices table { width: 100%; border-collapse: collapse; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid #eee4d8; }
+th { color: white; background: #201713; }
+.order { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+form { display: grid; gap: 14px; }
+form label { display: grid; gap: 7px; font-size: 13px; font-weight: bold; }
+input, select { padding: 13px; border: 1px solid #eee4d8; border-radius: 8px; background: #fff8ee; }
+.map { min-height: 300px; overflow: hidden; border-radius: 16px; }
+.map iframe { width: 100%; height: 100%; min-height: 300px; border: 0; }
+footer { min-height: 90px; padding: 20px max(24px, calc((100% - 1152px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 20px; color: white; background: #201713; }
+footer img { width: 140px; }
+@media (max-width: 800px) { .navbar { height: auto; flex-wrap: wrap; padding-top: 18px; padding-bottom: 18px; } .nav-links { order: 3; width: 100%; justify-content: space-between; gap: 10px; } .hero { margin: 15px; padding: 28px; grid-template-columns: 1fr; } .products, .combos, .benefits { grid-template-columns: 1fr 1fr; } .order { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .nav-contact > a { display: none; } .hero { padding: 22px; } h1 { font-size: 40px; } .hero-categories { gap: 18px; } .products, .combos, .benefits { grid-template-columns: 1fr; } .categories { overflow: auto; } .categories span { white-space: nowrap; } h2 { font-size: 28px; } footer { flex-wrap: wrap; } }
+
+/* Hover holatlari */
+.nav-links a,
+.nav-contact a,
+button {
+  transition: color 0.2s, background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-links a:hover,
+.nav-contact > a:hover {
+  color: #df241f;
+}
+
+.cart-button:hover {
+  background: #df241f;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px #20171333;
+}
+
+.hero-buttons button:hover,
+.combos button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 14px #0003;
+}
+
+.red-button:hover {
+  background: #bd1d19;
+}
+
+.outline-button:hover {
+  color: #201713;
+  background: white;
+}
+
+.combos button:hover {
+  background: #df241f;
+}
+
+button:focus-visible,
+.nav-links a:focus-visible {
+  outline: 3px solid #ffc72c;
+  outline-offset: 3px;
+}
+button { cursor: pointer; }
+
+.categories span {
+  cursor: pointer;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.categories span:hover {
+  color: white;
+  border-color: #201713;
+  background: #201713;
+}
+
+/* Mahsulot kartalari */
+.product {
+  position: relative;
+  min-height: 370px;
+  padding-bottom: 68px;
+  border-radius: 18px;
+  background: white;
+}
+
+.product img {
+  display: block;
+  height: 220px;
+  padding: 10px;
+  object-fit: contain;
+  background-color: #fff;
+  background-image: linear-gradient(45deg, #e9e9e9 25%, transparent 25%), linear-gradient(-45deg, #e9e9e9 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #e9e9e9 75%), linear-gradient(-45deg, transparent 75%, #e9e9e9 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+.product h3 { margin-top: 14px; font-size: 16px; }
+.product p { font-size: 13px; }
+.product strong { position: absolute; bottom: 21px; left: 0; margin: 0 16px; }
+.add-button {
+  position: absolute;
+  right: 16px;
+  bottom: 15px;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  color: white;
+  background: #df241f;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+.add-button:hover { background: #bd1d19; transform: scale(1.08); }
+
+/* Desktop kartalar o‘lchami */
+.products {
+  width: min(1136px, 100%);
+  margin-right: auto;
+  margin-left: auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.product {
+  width: 100%;
+  height: 446.09px;
+  min-height: 0;
+}
+
+.product img {
+  height: 250px;
+}
+
+@media (max-width: 800px) {
+  .product { height: auto; min-height: 370px; }
+}
+
+
+.products { gap: 20px; }
+
+.product img {
+  width: 100%;
+  height: 250px;
+  padding: 0;
+  object-fit: cover;
+}
+
+          <article>
+            <h3>Yakka</h3>
+            <strong>45 000 so‘m</strong>
+            <ul><li>Klassik burger</li><li>Kartoshka fri</li><li>Limonad 0,5 l</li></ul>
+            <button type="button">Tanlash</button>
+          </article>
+          <article class="popular">
+            <p class="label">Eng ko‘p tanlanadi</p>
+            <h3>Juftlik</h3>
+            <strong>85 000 so‘m</strong>
+            <ul><li>2 ta chizburger</li><li>2 ta kartoshka fri</li><li>2 ta limonad</li><li>Sous tanlovi</li></ul>
+            <button type="button">Tanlash</button>
+          </article>
+          <article>
+            <h3>Oilaviy</h3>
+            <strong>160 000 so‘m</strong>
+            <ul><li>4 ta burger</li><li>2 ta lavash</li><li>4 ta kartoshka fri</li><li>1,5 l limonad</li><li>Desert sovg‘a</li></ul>
+            <button type="button">Tanlash</button>
+          </article>
+        '@
+$html=$html.Substring(0,$start)+$inner+$html.Substring($end)
+Set-Content -LiteralPath $p -Value $html -Encoding utf8
+@'
+
+/* Kombo kartalar Figma maketiga mos */
+.combo { background: white; }
+.combos article {
+  min-height: 370px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  border-color: #f0e4d5;
+  background: #fff8ee;
+}
+.combos .popular { border-color: #df241f; background: #df241f; }
+.combos h3 { margin: 8px 0 2px; font-size: 18px; }
+.combos article > strong { font-size: 29px; }
+.combos ul {
+  display: grid;
+  gap: 9px;
+  margin: 14px 0 22px;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+.combos li::before { content: "✓"; margin-right: 9px; color: #df241f; font-weight: bold; }
+.combos .popular li::before { color: #ffc72c; }
+.combos .popular .label {
+  width: max-content;
+  margin: 0 0 5px;
+  padding: 7px 13px;
+  border-radius: 20px;
+  color: #201713;
+  background: #ffc72c;
+  font-size: 10px;
+  letter-spacing: 0;
+}
+.combos button {
+  width: 200px;
+  max-width: 100%;
+  margin-top: auto;
+}
+
+/* Kombo kartalarining Figma o‘lchami */
+.combos {
+  width: min(1136px, 100%);
+  margin-right: auto;
+  margin-left: auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.combos article {
+  height: 494.37px;
+  min-height: 0;
+}
+
+@media (max-width: 800px) {
+  .combos { width: 100%; }
+  .combos article { height: auto; min-height: 370px; }
+}
+@media (max-width: 800px) { .combos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 800px) { .combos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .combos { grid-template-columns: 1fr; } }
+
+
+/* Hero narx paneli: ixcham bir qator */
+.hero-image { margin-bottom: 8px; }
+.hero-price {
+  padding: 12px 16px;
+  gap: 14px;
+  border-radius: 18px;
+}
+.hero-price p { white-space: nowrap; }
+@media (max-width: 520px) {
+  .hero-price { padding: 10px 12px; gap: 6px; }
+  .hero-price p { white-space: normal; font-size: 10px; }
+  .hero-price .price { font-size: 12px; }
+}
+
+/* Kombo kartalarining yakuniy ko‘rinishi */
+.combos article { background: #F0E3D0; }
+.combos .popular { background: #df241f; }
+.combos button {
+  align-self: center;
+  cursor: pointer;
+}
+.combos button:hover {
+  background: #201713;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Afzalliklar va footer */
+.benefits {
+  width: 100%;
+  max-width: none;
+  padding: 55px max(24px, calc((100% - 1080px) / 2));
+  background: #fff8ee;
+}
+.benefits article {
+  min-height: 204px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #eee4d8;
+  border-radius: 18px;
+  text-align: center;
+  background: white;
+}
+.benefit-icon { width: 72px; height: 72px; margin-bottom: 8px; }
+.benefits article b { font-size: 16px; }
+.benefits article p { max-width: 250px; margin: 8px 0 0; font-size: 12px; line-height: 1.6; }
+footer { padding: 0; color: white; background: #201713; }
+.footer-content {
+  max-width: 1184px;
+  margin: auto;
+  padding: 48px 24px 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 35px;
+}
+.footer-brand { display: inline-flex; align-items: center; gap: 10px; color: white; font-size: 19px; font-weight: bold; }
+.footer-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px; color: white; background: #df241f; }
+.footer-brand-block p, .footer-column span { color: #b7aaa1; font-size: 12px; line-height: 1.7; }
+.footer-column { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.footer-column h3 { margin: 3px 0 7px; font-size: 14px; }
+.footer-column a { color: #b7aaa1; font-size: 12px; }
+.footer-column a:hover { color: white; }
+.footer-bottom { max-width: 1184px; margin: auto; padding: 17px 24px; display: flex; justify-content: space-between; border-top: 1px solid #493d36; color: #9f9289; font-size: 11px; }
+@media (max-width: 800px) {
+  .benefits { padding: 40px 24px; }
+  .footer-content { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .footer-content { grid-template-columns: 1fr 1fr; gap: 28px 18px; padding: 36px 20px; }
+  .footer-brand-block { grid-column: span 2; }
+  .footer-bottom { flex-direction: column; gap: 6px; }
+}
